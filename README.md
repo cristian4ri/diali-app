@@ -8,7 +8,7 @@ Diali es una agenda personal en español. Reúne tu agenda del día, rutinas, h�
 2. Cuando termine la descarga, ábrelo. Android pedirá permiso para instalar apps desde ese lugar: acéptalo.
 3. Abre Diali y toca **Continuar con Google**.
 
-## En la computadora: [descargar para Windows](https://github.com/cristian4ri/diali-app/releases/tag/escritorio-v1.2.0)
+## En la computadora: [descargar para Windows](https://github.com/cristian4ri/diali-app/releases/tag/escritorio-v1.3.0)
 
 1. Abre el enlace y haz clic en el archivo que termina en **.exe**.
 2. Cuando termine la descarga, ábrelo. Si Windows muestra un aviso azul, toca **Más información** y luego **Ejecutar de todas formas**.
